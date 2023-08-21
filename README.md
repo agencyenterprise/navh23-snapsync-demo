@@ -6,7 +6,7 @@ SnapSync leverages IPFS and Piñata to enable the backup and sharing of Metamask
 
 There are two Github repositories required to demonstrate the functionality.
 
-1. The [SnapSync repo](https://github.com/agencyenterprise/navh23-snapsync), which is the underlying snap that handles the connection to IPFS and can be included in other snaps as an npm package
+1. The [SnapSync repo](https://github.com/agencyenterprise/navh23-snapsync), which is the underlying snap that handles the connection to IPFS and can be included in other snaps as an npm package.
 2. This demo repo, which implements the snap and demonstrates saving and fetching the states from IPFS.
 
 ![img](./snapsync-demo-screenshot.png)
